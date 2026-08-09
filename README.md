@@ -15,6 +15,7 @@ dotenvx を使う場合:
 cp .env.example .env  # または手動で作成
 
 dotenvx run -- go run main.go
+
 ```
 
 ## .env の設定
