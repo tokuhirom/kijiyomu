@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  build-kijiyomu:
     runs-on: ubuntu-latest
 
     steps:
@@ -61,7 +61,7 @@ jobs:
           path: _site
 
   deploy:
-    needs: build
+    needs: build-kijiyomu
     runs-on: ubuntu-latest
 
     environment:
